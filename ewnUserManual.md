@@ -11,7 +11,7 @@ ewn is launched by two shell scripts in the `bin` folder: `ewn` for Linux and ot
 ewn searches for dictionary using two methods:
  1. looking for `ewn.xml` configuration file in the current directory. This file is a standard extJWNL configuration file. Take `file_properties.xml` as an example, rename it and edit to suit your situation.
  1. looking for `WNHOME` environment variable and opening the dictionary using [Dictionary.getFileBackedInstance(dictionaryPath)](http://extjwnl.sourceforge.net/javadocs/net/sf/extjwnl/dictionary/Dictionary.html#getFileBackedInstance)
- 1. looking loading default resource instance [Dictionary.getDefaultResourceInstance()](http://extjwnl.sourceforge.net/javadocs/net/sf/extjwnl/dictionary/Dictionary.html#getDefaultResourceInstance)
+ 1. loading default resource instance [Dictionary.getDefaultResourceInstance()](http://extjwnl.sourceforge.net/javadocs/net/sf/extjwnl/dictionary/Dictionary.html#getDefaultResourceInstance)
 
 # Operation Modes
 There are three operation modes:
