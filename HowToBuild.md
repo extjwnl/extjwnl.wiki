@@ -24,6 +24,6 @@ This will create the same amount of artifacts as in Maven Central, however, you 
 
 There are two test profiles available: `tests` and `integration-tests`.
 
-The `tests` profile enables normal unit tests and coverage. Most tests run in memory, using test resources for configuration. Some tests run on unpacked copy of WordNet 3.0 data files.
+The `tests` profile enables normal unit tests and coverage. Most tests run in memory, using test resources for configuration. Some tests run on unpacked copy of WordNet data files.
 
-The `integration-tests` profiles enables integration test (applicable to `utilities`) module. Integration tests convert WordNet 3.1 data into map and H2 database format and run tests. The convertion is done once and converted data will be preserved till the next `mvn clean`.
+The `integration-tests` profiles enables integration test (applicable to `utilities`) module. Integration tests convert WordNet data into map and H2 database format and run tests. The convertion is done once and converted data will be preserved till the next `mvn clean`.
