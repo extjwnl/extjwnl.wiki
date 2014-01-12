@@ -4,7 +4,6 @@ extJWNL (Extended Java WordNet Library) is a Java API for creating, reading and 
 
 # Starting Points
 
- * (GettingStarted) -- get started with extJWNL
  * (Documentation) -- it does not work? RTFM!
  * (ewnUserManual) -- ewn ( edit WordNet ) tool user manual
  * (GettingSupport) -- got stuck? read how to help yourself here or how to ask us
