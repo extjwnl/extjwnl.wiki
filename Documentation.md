@@ -12,4 +12,4 @@ extJWNL is accompanied with
  * Javadocs
    * check out `doc\apidocs` in binary release or [online extJWNL javadocs](http://extjwnl.sf.net/javadocs/index.html)
  * this Wiki
- * [http://autayeu.com a developer] who might answer your questions
+ * [a developer](http://autayeu.com) who might answer your questions
