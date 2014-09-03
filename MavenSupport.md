@@ -11,7 +11,7 @@ To add extJWNL to your project, add the following to your `pom.xml`
 <dependency>
     <groupId>net.sf.extjwnl</groupId>
     <artifactId>extjwnl</artifactId>
-    <version>1.7.1</version>
+    <version>1.8.0</version>
 </dependency>
 ```
 
@@ -20,7 +20,7 @@ To use WordNet from extJWNL resource data file, add the following to your `pom.x
 <dependency>
     <groupId>net.sf.extjwnl</groupId>
     <artifactId>extjwnl-data-wn31</artifactId>
-    <version>1.1</version>
+    <version>1.2</version>
 </dependency>
 ```
 and create dictionary instance:
