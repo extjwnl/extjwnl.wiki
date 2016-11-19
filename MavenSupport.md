@@ -11,7 +11,7 @@ To add extJWNL to your project, add the following to your `pom.xml`
 <dependency>
     <groupId>net.sf.extjwnl</groupId>
     <artifactId>extjwnl</artifactId>
-    <version>1.9.1</version>
+    <version>1.9.2</version>
 </dependency>
 ```
 
